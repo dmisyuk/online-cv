@@ -4,24 +4,24 @@
 
 sidebar:
   position: right # position of the sidebar : left or right
-  about: True # set to False or comment line if you want to remove the "how to use?" in the sidebar
-  education: True # set to False if you want education in main section instead of in sidebar
+  about: False # set to False or comment line if you want to remove the "how to use?" in the sidebar
+  education: False # set to False if you want education in main section instead of in sidebar
 
   # Profile information
   name: David Misyuk
-  tagline: Fresh Clemson Graduate
+  tagline: Junior Software Engineer · AI Vision & Pathfinding
   avatar: profile.png #place a 100x100 picture inside /assets/images/ folder and provide the name of the file below
 
   # Sidebar links
   email: davidmisyuk12@gmail.com
-  phone: 864 425 8159
-  timezone: Eastern Time # Enter your timezone, e.g., America/Havana, Africa/Casablanca, America/North_Dakota/Center
-  citizenship: Unites States
-  website: https://example.com/ # Include the full website URL, including "http://" or "https://".
+  phone: (864) 425-8159
+  # IANA name so the timezone link has no spaces. Label is what visitors see.
+  timezone: America/New_York
+  timezone_label: Eastern Time
+  citizenship: United States
+  website: https://dmisyuk.github.io/online-cv/
   linkedin: dmisyuk
   github: dmisyuk
-  telegram: # add your nickname without '@' sign
-  
 
   languages:
     title: Languages
@@ -36,70 +36,81 @@ sidebar:
     title: Interests
     info:
     - item: Tinkerer
-      link:
 
     - item: Snowboarding
-      link:
-
 
 
 career-profile:
-  title: Career Profile
+  title: Summary
   summary: |
-    Recent graduate from Clemson University with experience in developing
-    web apps and autonomous driving vehicles.
+    Clemson University computer science graduate with a minor in Artificial Intelligence, targeting junior software engineering and applied AI roles in computer vision, pathfinding, and robotics.
+
+    Since graduation, working on the [GoatRent.com](https://goatrent.com) front end: a blog set up in Sanity CMS, social media and ads, and AI-assisted content and automation workflows.
+
+    AI class project: a TurboPi robot that tracks colored obstacles with a camera and uses A* search to plan and follow a path around them. Also built responsive web applications and a PPM image cleaner. Works in Python, C/C++, Java, JavaScript, and SQL, and uses PyTorch and Jupyter Notebook.
+
+    Alongside school, repairs computers and network devices, dispatches truck loads, and has hands-on diesel mechanical experience.
+
 education:
   title: Education
   info:
-  - degree: BS in Computer Science, Minor in Artificial Intelligence
+  - degree: B.S. in Computer Science, Minor in Artificial Intelligence
     university: Clemson University
-    time: 2022 - 2026
+    time: 2022 – 2026
     details: |
-      Studied in Artificial Intelligence, machine learning, data science,
-      web developement, web accessability and cyber security.
-      Programming languages laerned: C++, C, python, Java, Java Script, SQL,
-      OCAML, Prolog, and matlab.
-        - Created an autonoumous obstacle avoiding robot.
-        - Developed two web applications.
-        - Evaluated web pages for accessability.
-        - Created a .ppm image noise cleaning program
+      Coursework in artificial intelligence, machine learning, data science, web development, web accessibility, and cybersecurity.
+      Languages studied: C, C++, Python, Java, JavaScript, SQL, OCaml, Prolog, and MATLAB.
+      - Built a TurboPi obstacle-avoiding robot for an AI class, using camera color tracking and A* pathfinding.
+      - Built two web applications and a PPM image noise-cleaning program.
+      - Evaluated web pages for accessibility.
 
-  - degree: Associates in Science
+  - degree: Associate in Science
     university: Spartanburg Community College
-    time: 2020 - 2022
+    time: 2020 – 2022
     details: |
-      Studied in programming and engineering. Studied C++ and Java.
-      Learned fluid dynanmics and structural engineering.
-        - Created a small 3d printed bridge that held a cars weight.
-        - Performed load bearing tests and evaluations on a bridge design.
+      Coursework in programming and engineering, including C++ and Java, plus fluid dynamics and structural engineering.
+      - Designed a small 3D-printed bridge that supported a car's weight.
+      - Ran load-bearing tests and evaluations on the bridge design.
 
 experiences:
-  title: Experiences
+  title: Experience
   info:
+  - role: Front-end & Growth Contributor
+    time: 2026 – Present
+    company: GoatRent
+    url: https://goatrent.com
+    details: |
+      Early-stage work on [GoatRent.com](https://goatrent.com), a marketplace where people rent, buy, and sell tools, trailers, and gear.
+      - Work on the front end.
+      - Set up the GoatRent blog using Sanity CMS.
+      - In charge of social media and ads.
+      - Use AI-assisted workflows for content and automation.
+
   - role: Computer Technician
-    time: 2020 - Present
+    time: 2020 – Present
     company: MTI, LLC
     details: |
-      Part time repairing and maintaining computers and network devices for a small
-      family owned business.
-       - Developed skill in repairing and maintaing computer and network devices.
+      Part-time technician for a small family-owned business.
+      - Repair and maintain computers and network devices.
+
   - role: Truck Driver Dispatcher
-    time: 2024 - Present
+    time: 2024 – Present
     company: Sky Transport LLC
     details: |
-      Found, booked and processed truck loads for a small family owned business.
-        - Developed negotiating skills.
-        - Developed business acumen.
+      Find, book, and process truck loads for a small family-owned carrier.
+      - Negotiate load bookings and handle day-to-day dispatch.
+
   - role: Diesel Mechanic
-    time: 2025 - 2026
+    time: 2025 – 2026
     company: Vals Auto Sales
     details: |
-      Worked on removing and assembling parts on diesel trucks and trailers.
+      Hands-on work on diesel trucks and trailers.
+      - Removed and assembled parts on trucks and trailers.
 
 certifications:
   title: Certifications
   list:
-  - name: Introduction to Web Accessability
+  - name: Introduction to Web Accessibility
     start: 2026
     end:
     organization: W3Cx
@@ -107,100 +118,54 @@ certifications:
     credentialurl: https://www.edx.org/learn/web-accessibility
     credentialname: W3Cx
     details: |
-      Developed a strong understanding of WCAG guidlines for making websites accessable
-      for disabled people. Learned how different types of people with disabilites
-      interact with technology, the broader benefits of assistive technology for people with
-      or without disabilities, and how to integrate accessabilty into designs and development.
-  # - name: Git learning
-  #   start: 2019
-  #   end:
-  #   organization: Microsoft
-  #   credentialid: 111-222
-  #   credentialurl: www.github.com
-  #   credentialname: Github
-  #   details: |
-  #     Older certification. Lorem ipsum dolor sit amet, consectetur
-  #     adipiscing elit.
-  #     Nullam eget orci purus. Nullam ultrices neque nibh.
-  #     Aenean fermentum, felis vulputate suscipit accumsan,
-  #     sem enim bibendum augue, sed convallis arcu lacus at dui.
-  #     Pellentesque et nibh suscipit, vestibulum turpis eu, semper tortor.
-  #     Praesent felis nibh, eleifend id eleifend id, dictum id enim.
-  #     Praesent venenatis erat non augue suscipit consectetur.
+      Studied the WCAG guidelines for making websites accessible to people with disabilities. Learned how people with different disabilities use technology, how assistive technology helps people with and without disabilities, and how to include accessibility in design and development.
 
 projects:
   title: Projects
   intro: >
-    You can list your side projects in this section. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum et ligula in nunc bibendum fringilla a eu lectus.
+    The TurboPi robot leads this section: an AI-class build that combines camera color tracking with A* pathfinding. Other coursework covers web apps and image processing.
   assignments:
-  - title: Autonomous object avoidance robot
-    link: "#"
-    tagline: "An autonomous robot that uses a camera with color detection and a perspective plane with A star search to make and follow a path around obtsacles"
+  - title: Autonomous Obstacle-Avoidance Robot
+    link: https://github.com/dmisyuk/TurboPi_Obstacle-_Avoidance
+    featured: true
+    label: Featured · AI class
+    tagline: TurboPi robot that uses camera color tracking and A* pathfinding to go around obstacles.
+    details: |
+      - Built for an AI class. A camera and color tracking locate obstacles on a perspective plane.
+      - A* search plans a path, and the robot follows it around the obstacles.
 
-  - title: Driver  Incentive Program
-    link: "#"
-    tagline: "A responsive website that allows sponsors to reward drivers for good behavior using an ebay API."
+  - title: Interactive Resume & Gemini Assistant
+    link: https://github.com/dmisyuk/online-cv
+    demo: https://dmisyuk.github.io/online-cv/
+    tagline: Personal resume site with an on-page Gemini assistant for questions about David's background.
+    details: |
+      - Published this resume as an interactive site covering projects, experience, education, and skills.
+      - Added a chat assistant so recruiters can ask about his stack, projects, and how to get in touch.
+
+  - title: Driver Incentive Program
+    tagline: Responsive website where sponsors reward drivers for good behavior.
+    details: |
+      - Built a responsive site for a driver rewards program.
+      - Used an eBay API so sponsors can reward drivers.
 
   - title: Tiger Tix
-    link: "#"
-    tagline: "A responsive website designed for purchasing tickets for Clemson events."
+    tagline: Responsive website for purchasing tickets to Clemson events.
+    details: |
+      - Designed a responsive site for buying tickets to Clemson University events.
 
   - title: Image Noise Cleaner
-    link: "#"
-    tagline: "A program that cleans noise from .ppm files using multiple noisy images to make a single clear one."
-
-
-# oss:
-#   title: OSS Contributions
-#   intro: >
-#     You can list your open source software contributions in this section. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum et ligula in nunc bibendum fringilla a eu lectus.
-#   contributions:
-#   - title: Tempo
-#     link: "#"
-#     tagline: "A responsive website template designed to help startups promote their products or services and to attract users &amp; investors"
-
-#   - title: Atom
-#     link: "#"
-#     tagline: "A comprehensive website template solution for startups/developers to market their mobile apps."
-
-#   - title: Delta
-#     link: "#"
-#     tagline: "A responsive Bootstrap one page theme designed to help app developers promote their mobile apps"
-
-# publications:
-#   title: Publications
-#   intro: |
-#     You can list your publications in this section. Lorem ipsum dolor sit
-#     amet, consectetur adipiscing elit. Vestibulum et ligula in nunc
-#     bibendum fringilla a eu lectus.
-#   papers:
-#   - title: The Art of Computer Programming
-#     link: "#"
-#     authors: Donald E. Knuth
-#     conference: Addison-Wesley, 1968
-
-#   - title: "Genetic Programming III: Darwinian Invention &amp; Problem Solving"
-#     link: "#"
-#     authors: Koza, J.R., Andre, D., Bennett, F.H., Keane, M.A.
-#     conference: "Morgan Kaufmann Publishers Inc., San Francisco, CA, USA, 1st edn. (1999)"
-
-#   - title: A syntax directed compiler for Algol 60
-#     link: "#"
-#     authors: Edgar T. Irons
-#     conference: "Comm. ACM 4 (1961), 51–55"
+    tagline: Program that turns several noisy PPM images into one clearer image.
+    details: |
+      - Cleaned noise in PPM files by combining multiple noisy images into a single clearer image.
 
 recommendations:
   title: Recommendations
   list:
   - person: Igor Misyuk
-    email: perezyareli@example.com
-    phone: 360 281 4236
     role: Owner of Sky Transport LLC
     recommendation: |
       David Misyuk is a super employee!
   - person: Alex Livchin
-    email: larah@example.com
-    phone: 864 542 6699
     role: Owner of Vals Auto
     recommendation: |
       I would like to work with David Misyuk again!
@@ -208,34 +173,38 @@ recommendations:
       He is a great employee!
 
 skills:
-  - title: Skills &amp; Proficiency
+  title: Skills
+  groups:
+  - title: Languages
+    items:
+    - C
+    - C++
+    - Python
+    - Java
+    - JavaScript
+    - SQL
 
-    toolset:
-    - name: C and C++
-      level: 90%
+  - title: AI / ML
+    items:
+    - PyTorch
+    - Jupyter Notebook
 
-    - name: Python, Pytorch, and Jupyter Notebook
-      level: 80%
+  - title: Web & Backend
+    items:
+    - JavaScript
+    - CSS
+    - SQL
+    - Sanity CMS
 
-    - name: Java & JUnit
-      level: 75%
+  - title: Tools
+    items:
+    - JUnit
+    - Jupyter Notebook
 
-    - name: Javascript
-      level: 60%
-
-    - name: CSS
-      level: 75%
-
-    - name: SQL
-      level: 80%
-
-  - title: Other Skills
-    toolset:
-    - name: Stick and Mig welding
-      level: 80%
-
-    - name: Mechanic
-      level: 90%
+  - title: Hands-on
+    items:
+    - Stick and MIG welding
+    - Mechanic
 
 footer: >
-  Designed with <i class="fas fa-heart"></i> by <a href="http://themes.3rdwavemedia.com" target="_blank" rel="nofollow">Xiaoying Riley</a>
+  Designed with <i class="fas fa-heart"></i> by <a href="http://themes.3rdwavemedia.com" target="_blank" rel="noopener noreferrer">Xiaoying Riley</a>

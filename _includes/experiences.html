@@ -19,7 +19,14 @@
         <div class="time">{{ experience.time }}</div>
       </div><!--//upper-row-->
 
-      <div class="company">{{ experience.company }}</div>
+      <div class="company">
+        {% assign company_url = experience.url | default: "" | strip %}
+        {% if company_url != "" and company_url != "#" %}
+        <a href="{{ company_url }}" target="_blank" rel="noopener noreferrer">{{ experience.company }}</a>
+        {% else %}
+        {{ experience.company }}
+        {% endif %}
+      </div>
 
     </div><!--//meta-->
 
