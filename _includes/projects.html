@@ -17,18 +17,48 @@
   {% endif %}
 
   {% for project in projects.assignments %}
-    <div class="item">
+    {% assign project_link = project.link | default: "" | strip %}
+    {% assign project_demo = project.demo | default: "" | strip %}
+    <div class="item{% if project.featured %} featured{% endif %}">
+      {% if project.label %}
+      <p class="project-label">{{ project.label }}</p>
+      {% endif %}
 
-      <span class="project-title">
-        {% if project.link %}
-        <a href="{{ project.link }}" target="_blank">{{ project.title }}</a>
+      <h3 class="project-title">
+        {% if project_link != "" and project_link != "#" %}
+        <a href="{{ project_link }}" target="_blank" rel="noopener noreferrer">{{ project.title }}</a>
         {% else %}
         {{ project.title }}
         {% endif %}
-      </span>
+      </h3>
 
       {% if project.tagline %}
-      - <span class="project-tagline">{{ project.tagline }}</span>
+      <p class="project-tagline">{{ project.tagline }}</p>
+      {% endif %}
+
+      {% if project.details %}
+      <div class="details">
+        {{ project.details | markdownify }}
+      </div>
+      {% endif %}
+
+      {% assign show_demo = false %}
+      {% assign show_link = false %}
+      {% if project_demo != "" and project_demo != "#" %}
+        {% assign show_demo = true %}
+      {% endif %}
+      {% if project_link != "" and project_link != "#" %}
+        {% assign show_link = true %}
+      {% endif %}
+      {% if show_demo or show_link %}
+      <div class="project-links">
+        {% if show_demo %}
+        <a href="{{ project_demo }}" target="_blank" rel="noopener noreferrer">Live site</a>
+        {% endif %}
+        {% if show_link %}
+        <a href="{{ project_link }}" target="_blank" rel="noopener noreferrer">Source</a>
+        {% endif %}
+      </div>
       {% endif %}
 
     </div><!--//item-->

@@ -27,10 +27,17 @@
         </div>
         {% if certifications.credentialurl %}
         <div class="cert-url">
+          {% assign cred_url = certifications.credentialurl | strip %}
+          {% if cred_url contains "://" %}
+          {% elsif cred_url contains "//" %}
+            {% assign cred_url = cred_url | prepend: "https:" %}
+          {% else %}
+            {% assign cred_url = cred_url | prepend: "https://" %}
+          {% endif %}
           <a
-            href="//{{ certifications.credentialurl }}"
+            href="{{ cred_url }}"
             target="_blank"
-            rel="noreferrer nofollow noopener"
+            rel="noopener noreferrer"
             >{{ certifications.credentialname }}</a
           >
         </div>

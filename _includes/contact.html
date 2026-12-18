@@ -14,14 +14,14 @@
     {% endif %}
 
     {% if sidebar.citizenship %}
-    <li class="phone"><i class="fas fa-passport"></i>
-      <a href="">{{ sidebar.citizenship }}</a>
+    <li class="citizenship"><i class="fas fa-passport"></i>
+      <span>{{ sidebar.citizenship }}</span>
     </li>
     {% endif %}
 
     {% if sidebar.timezone %}
     <li class="timezone"><i class="fas fa-clock"></i>
-      <a href="https://worldtimeapi.org/timezone/{{ sidebar.timezone }}" target="_blank">{{ sidebar.timezone }} Timezone</a>
+      <a href="https://worldtimeapi.org/api/timezone/{{ sidebar.timezone }}" target="_blank" rel="noopener noreferrer">{{ sidebar.timezone_label | default: sidebar.timezone }}</a>
     </li>
     {% endif %}
 
@@ -33,7 +33,7 @@
 
     {% if sidebar.website %}
     <li class="website"><i class="fas fa-globe-americas"></i>
-      <a href="{{ sidebar.website }}" target="_blank">{{ sidebar.website }}</a>
+      <a href="{{ sidebar.website }}" target="_blank" rel="noopener noreferrer">{{ sidebar.website | remove: "https://" | remove: "http://" }}</a>
     </li>
     {% endif %}
 

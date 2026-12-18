@@ -11,20 +11,41 @@
 
   .wrapper {
     display: block;
+    border-radius: 0;
+    box-shadow: none;
   }
 
   .main-wrapper {
-    padding: 30px;
+    padding: 28px 22px;
   }
 
-  .main-wrapper .time {
+  .main-wrapper .time,
+  .main-wrapper .cert-url {
     position: static;
     display: block;
-    margin-top: 5px;
+    margin: 4px 0 0;
+    white-space: normal;
   }
 
-  .main-wrapper .upper-row {
+  .main-wrapper .upper-row,
+  .main-wrapper .second-upper-row {
     margin-bottom: 0;
+  }
+
+  .sidebar-wrapper .name {
+    font-size: 28px;
+  }
+
+  .contact-list a,
+  .contact-list span {
+    overflow-wrap: anywhere;
+  }
+
+  .print-button,
+  .pdf-button {
+    position: static;
+    margin: 12px 0 0 12px;
+    box-shadow: none;
   }
 }
 /* Small devices (tablets, 768px and up) */

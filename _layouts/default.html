@@ -9,12 +9,12 @@
 {% include head.html %}
 
 <body>
-  <button onclick="print()" class="print-button d-print-none">
-    <i class="fas fa-file-pdf"></i>Print
+  <button onclick="printResume()" class="print-button d-print-none" type="button" aria-label="Open the print view">
+    <i class="fas fa-print" aria-hidden="true"></i>Print
   </button>
 
-  <button onclick="generatePDF()" class="pdf-button d-print-none" id="pdfButton">
-    <i class="fas fa-file-pdf"></i>PDF
+  <button onclick="generatePDF()" class="pdf-button d-print-none" id="pdfButton" type="button" data-print-url="{{ site.baseurl }}/print/" aria-label="Download a PDF resume">
+    <i class="fas fa-file-pdf" aria-hidden="true"></i>PDF
   </button>
 
   {% include ai-widget.html %}
